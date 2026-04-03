@@ -1,0 +1,39 @@
+# 数据库
+*.db
+*.db-shm
+*.db-wal
+
+# 日志
+*.log
+logs/
+
+# 截图和临时文件
+*.png
+*.jpg
+*.gif
+*.pdf
+*.html
+!README.html
+
+# 操作系统
+.DS_Store
+Thumbs.db
+
+# 敏感项目目录
+memory/2026-0*.md
+memory/projects/
+memory/x-watches/
+memory/backups/
+memory/heartbeat-state.json
+
+# 个人临时文件
+captcha-*
+tiktok-*
+google-*
+wechat-*
+okx-dashboard*
+wifi-*
+
+# skills 里含敏感信息的
+skills/*/credentials*
+skills/*/.env*
